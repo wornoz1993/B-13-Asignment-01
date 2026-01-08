@@ -16,3 +16,7 @@ git push -u origin main
 git remote add origin https://github.com/wornoz1993/B-13-Asignment-01.git
 git branch -M main
 git push -u origin main
+
+github repository link is: https://github.com/wornoz1993/B-13-Asignment-01
+
+live website link (github pages) :  https://wornoz1993.github.io/B-13-Asignment-01/
